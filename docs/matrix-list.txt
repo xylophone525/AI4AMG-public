@@ -1,0 +1,16 @@
+ACUSIM/Pres_Poisson.mtx.gz
+Bourchtein/atmosmodd.mtx.gz
+Bourchtein/atmosmodl.mtx.gz
+HB/sherman2.mtx.gz
+Janna/CoupCons3D.mtx.gz
+Janna/Serena.mtx.gz
+Janna/Transport.mtx.gz
+McRae/ecology2.mtx.gz
+Rothberg/cfd2.mtx.gz
+Rudnyi/water_tank.mtx.gz
+Schmid/thermal2.mtx.gz
+UTEP/Dubcova1.mtx.gz
+UTEP/Dubcova2.mtx.gz
+UTEP/Dubcova3.mtx.gz
+Wissgott/parabolic_fem.mtx.gz
+vanHeukelum/cage14.mtx.gz
